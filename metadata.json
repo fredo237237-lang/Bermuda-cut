@@ -1,0 +1,6 @@
+{
+  "name": "Bermuda Cut",
+  "description": "Studio 3D interactif pour créer et exporter de vraies vidéos cinématiques Free Fire sur la carte Bermuda à partir d'une simple photo de personnage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
